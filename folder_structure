@@ -1,0 +1,15 @@
+
+```
+📦 housing-price-prediction/
+├── 📁 data/
+│   ├── ames_data_no_missing.csv
+│   └── data_description.txt
+├── 📁 notebooks/
+│   └── Housing_Price_Prediction_Sahil_Verma.ipynb
+├── 📁 reports/
+│   ├── Housing_Price_Prediction_Sahil_Verma.docx
+│   └── Visual_Summary.png   # Optional
+├── README.md
+├── requirements.txt
+├── LICENSE  # (MIT License - Optional)
+```
